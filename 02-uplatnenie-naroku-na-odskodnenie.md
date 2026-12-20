@@ -16,7 +16,7 @@
 
 *Poznámka pod čiarou:* [2] Zákon č. 71/1967 Zb. o správnom konaní (správny poriadok).
 
-Paragraf § 4 upravuje príslušnosť a základné procesné pravidlá konania o odškodnení. Zákon zveruje rozhodovanie ústrednému orgánu štátnej správy a konanie výslovne vyníma z režimu všeobecných predpisov o správnom konaní.
+Ustanovenie § 4 upravuje príslušnosť a základné procesné pravidlá konania o odškodnení. Zákon zveruje rozhodovanie ústrednému orgánu štátnej správy a konanie výslovne vyníma z režimu všeobecných predpisov o správnom konaní.
 
 Odsek 1 určuje vecnú príslušnosť Ministerstva spravodlivosti Slovenskej republiky a zavádza legislatívnu skratku „ministerstvo“, ktorá sa používa vo zvyšku zákona. Ministerstvo je zároveň orgánom, ktorý odškodnenie vypláca (§ 6), a v prípadnom súdnom spore zastupuje Slovenskú republiku ako žalovanú (§ 5 ods. 2).
 
@@ -34,7 +34,7 @@ Odsek 4 vylučuje aplikáciu všeobecných predpisov o správnom konaní (pozná
 >
 > (2) Ak ministerstvo nevyhovie žiadosti alebo jej vyhovie iba sčasti, žiadateľ sa môže domáhať odškodnenia žalobou na súde proti Slovenskej republike zastúpenej ministerstvom najneskôr do jedného roka odo dňa doručenia stanoviska ministerstva.
 
-Paragraf § 5 upravuje výsledok konania pred ministerstvom a súdnu ochranu žiadateľa. Spolu s § 4 ods. 4 tvorí osobitný procesný model, v ktorom posúdenie nároku orgánom štátnej správy nie je správnym rozhodnutím a spor o nárok sa rieši pred súdom ako spor so štátom.
+Ustanovenie § 5 upravuje výsledok konania pred ministerstvom a súdnu ochranu žiadateľa. Spolu s § 4 ods. 4 tvorí osobitný procesný model, v ktorom posúdenie nároku orgánom štátnej správy nie je správnym rozhodnutím a spor o nárok sa rieši pred súdom ako spor so štátom.
 
 Odsek 1 ukladá ministerstvu posúdiť predloženú žiadosť a, ak je opodstatnená, priznať odškodnenie. Formulácia „prizná“ naznačuje, že pri splnení zákonných podmienok nejde o voľnú úvahu ministerstva – na odškodnenie je právny nárok. Výsledok posúdenia ministerstvo vyjadruje písomným stanoviskom, ktoré doručuje žiadateľovi do vlastných rúk. Spôsob doručenia má význam pre začiatok plynutia lehoty podľa odseku 2; doručenie do vlastných rúk umožňuje preukázať presný deň doručenia.
 
@@ -52,7 +52,7 @@ Príklad: Ministerstvo doručí žiadateľovi stanovisko, v ktorom mu prizná pe
 >
 > (2) Ak oprávnená osoba uvedená v § 2 ods. 3 zomrela, ministerstvo odškodnenie priznané osobe, na ktorú prešlo právo žiadať odškodnenie podľa § 2 ods. 4, vyplatí v hotovosti alebo prevodom na účet v banke alebo v pobočke zahraničnej banky, ktorá má sídlo v Slovenskej republike, ak o to táto osoba požiada a ak v žiadosti uvedie účet, na ktorý jej má byť náhrada vyplatená.
 
-Paragraf § 6 upravuje spôsob vyplatenia priznaného odškodnenia. Povinným subjektom je ministerstvo, ktoré o nároku zároveň rozhoduje (§ 4 ods. 1 a § 5 ods. 1); zákon tak sústreďuje posúdenie aj výplatu u jedného orgánu.
+Ustanovenie § 6 upravuje spôsob vyplatenia priznaného odškodnenia. Povinným subjektom je ministerstvo, ktoré o nároku zároveň rozhoduje (§ 4 ods. 1 a § 5 ods. 1); zákon tak sústreďuje posúdenie aj výplatu u jedného orgánu.
 
 Odsek 1 sa týka priamo oprávnenej osoby podľa § 2 ods. 3. Náhrada sa vypláca v hotovosti alebo prevodom na účet v banke alebo v pobočke zahraničnej banky, ktorá má sídlo v Slovenskej republike. Bezhotovostná výplata je viazaná na dve kumulatívne podmienky: oprávnená osoba o ňu musí požiadať a v žiadosti musí uviesť účet, na ktorý má byť náhrada vyplatená. Ak tieto podmienky splnené nie sú, ministerstvo vypláca v hotovosti. Zákon nevyžaduje, aby bol účet vedený na meno oprávnenej osoby; z hľadiska ochrany oprávnenej osoby je však vhodné, aby ministerstvo pri výplate na účet tretej osoby postupovalo obozretne.
 

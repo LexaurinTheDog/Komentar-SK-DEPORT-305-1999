@@ -48,7 +48,7 @@ Pre výklad celého zákona je podstatné, že § 1 ako účelové ustanovenie s
 
 *Poznámka pod čiarou:* [1] § 579 ods. 2 zákona č. 40/1964 Zb. Občiansky zákonník v znení neskorších predpisov.
 
-Paragraf § 2 je kľúčovým hmotnoprávnym ustanovením zákona. Vymedzuje skutočnosti, za ktoré odškodnenie patrí (odseky 1 a 2), okruh priamo oprávnených osôb (odsek 3) a prechod práva žiadať odškodnenie na pozostalých (odsek 4).
+Ustanovenie § 2 je kľúčovým hmotnoprávnym ustanovením zákona. Vymedzuje skutočnosti, za ktoré odškodnenie patrí (odseky 1 a 2), okruh priamo oprávnených osôb (odsek 3) a prechod práva žiadať odškodnenie na pozostalých (odsek 4).
 
 Odsek 1 zavádza legislatívnu skratku „koncentračný tábor“ a súhrnný pojem „deportácia“. Odškodnenie patrí za tri skutkové situácie: deportáciu do koncentračného tábora alebo zajateckého tábora, väznenie v ňom v rokoch 1939 až 1945 a smrť počas deportácie a väznenia. Pojem „deportácia“ tak v ďalšom texte zákona zahŕňa nielen samotný transport, ale aj pobyt v tábore a smrť v ňom. Časové ohraničenie rokmi 1939 až 1945 sa vzťahuje na väznenie v táboroch.
 
@@ -74,7 +74,7 @@ Príklad: Osoba deportovaná v roku 1944 zomrela v roku 1995. Jej manželka a dv
 >
 > (2) Ak oprávnená osoba uvedená v § 2 ods. 3 počas deportácie alebo ukrývania zomrela, patrí osobám uvedeným v § 2 ods. 4, ak im zomretý poskytoval alebo bol povinný poskytovať výživu, jednorazové odškodnenie v sume 3 319,40 eura. Ak právo na odškodnenie majú viaceré osoby, rozdelí sa uvedená suma medzi ne rovnakým dielom.
 
-Paragraf § 3 určuje rozsah odškodnenia. Odsek 1 vymedzuje plnenia, na ktoré má nárok priamo oprávnená osoba, odsek 2 osobitné jednorazové odškodnenie pre pozostalých po osobe, ktorá zomrela počas deportácie alebo ukrývania.
+Ustanovenie § 3 určuje rozsah odškodnenia. Odsek 1 vymedzuje plnenia, na ktoré má nárok priamo oprávnená osoba, odsek 2 osobitné jednorazové odškodnenie pre pozostalých po osobe, ktorá zomrela počas deportácie alebo ukrývania.
 
 Odsek 1 písm. a) ustanovuje paušálnu peňažnú náhradu v sume 99,59 eura za každý i začatý mesiac deportácie alebo ukrývania. Rozhodujúca je dĺžka obdobia perzekúcie vrátane času návratu do vlasti, ktorý sa podľa § 2 ods. 2 považuje za súčasť deportácie. Zaokrúhľovanie nahor („i začatý mesiac“) znamená, že aj niekoľkodňové prekročenie celého mesiaca zakladá nárok na náhradu za ďalší mesiac. Dôkazné bremeno o dĺžke deportácie alebo ukrývania nesie žiadateľ (§ 4 ods. 3).
 

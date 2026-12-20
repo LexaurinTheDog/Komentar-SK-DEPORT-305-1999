@@ -32,7 +32,7 @@
 
 *Poznámka pod čiarou:* [6] § 95 ods. 2 zákona č. 100/1988 Zb. v znení neskorších predpisov.
 
-Paragraf § 7 zavádza druhú, dlhodobo pôsobiacu zložku odškodnenia – príplatok k dôchodku. Na rozdiel od jednorazovej peňažnej náhrady podľa § 3 sa príplatok poskytuje opakovane spolu s dôchodkom, a preto má zákon v tejto časti praktický význam aj po uplynutí lehoty na uplatnenie nároku podľa § 4 ods. 2. Nárok na príplatok je odvodený od priznaného odškodnenia: bez priznaného odškodnenia príplatok nepatrí.
+Ustanovenie § 7 zavádza druhú, dlhodobo pôsobiacu zložku odškodnenia – príplatok k dôchodku. Na rozdiel od jednorazovej peňažnej náhrady podľa § 3 sa príplatok poskytuje opakovane spolu s dôchodkom, a preto má zákon v tejto časti praktický význam aj po uplynutí lehoty na uplatnenie nároku podľa § 4 ods. 2. Nárok na príplatok je odvodený od priznaného odškodnenia: bez priznaného odškodnenia príplatok nepatrí.
 
 Odsek 1 priznáva priamo oprávnenej osobe príplatok vo výške 1 euro mesačne za každý i začatý mesiac deportácie k vymenovaným druhom dôchodku (starobný, invalidný, čiastočný invalidný, výsluhový a invalidný výsluhový dôchodok). Ide o taxatívny výpočet. Na rozdiel od § 3 ods. 1 písm. a) a od odseku 2 tohto paragrafu odsek 1 uvádza len „mesiac deportácie“, nie ukrývania. Doslovný výklad by teda viedol k záveru, že osoba, ktorej bolo odškodnenie priznané výlučne za ukrývanie podľa § 2 ods. 3 písm. d), nárok na príplatok podľa odseku 1 nemá, hoci jej pozostalí by ho podľa odseku 2 mali. Tento nesúlad je výkladovou otázkou, pri ktorej možno zvažovať aj účelový výklad.
 
